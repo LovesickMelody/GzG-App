@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:45:30Z",
+  "generated_at": "2026-11-29T12:59:18Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -175,15 +175,15 @@
       "source": "mydealz"
     },
     {
-      "id": "94bc00629968",
-      "title": "Erasco Eintöpfe und Suppen nur in Dosen: 2 kaufen, 1 gratis (Cashback) bei REWE, EDEKA, famila, Globus & HIT",
+      "id": "95c6d91bc5b7",
+      "title": "Erasco Suppen nur im Glas: 2 kaufen, 1 gratis (Cashback) nur bei REWE, EDEKA, famila, Globus & HIT",
       "brand": null,
       "type": "gratis_testen",
       "max_refund_cents": null,
       "valid_from": "2026-11-28",
       "valid_to": "2026-12-31",
       "submission_deadline": "2026-12-31",
-      "url": "https://www.mydealz.de/deals/scondoo-erasco-suppeneintopfe-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884735",
+      "url": "https://www.mydealz.de/deals/scondoo-erasco-suppen-im-glas-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884741",
       "submit_url": "https://scondoo.de/?cashbackDetail=81874",
       "requirements": [
         "bonfoto",
@@ -196,7 +196,7 @@
         "Rewe"
       ],
       "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/Bhp7Y/2884735_1/re/150x150/qt/55/2884735_1.jpg",
+      "image_url": "https://static.mydealz.de/threads/raw/Eyt7T/2884741_1/re/150x150/qt/55/2884741_1.jpg",
       "limit_anzahl": 5000,
       "limit_zeitraum": null,
       "limit_reset": null,
@@ -295,8 +295,7 @@
       "url": "https://www.mydealz.de/deals/dentastix-gratis-testen-2879151",
       "submit_url": "https://promomo-pedigree.de/",
       "requirements": [
-        "bonfoto",
-        "iban"
+        "bonfoto"
       ],
       "retailers": [],
       "eans": [
@@ -308,7 +307,7 @@
       "limit_anzahl": 4500,
       "limit_zeitraum": "woche",
       "limit_reset": "Montags um 00:00 Uhr",
-      "limit_erschoepft": false,
+      "limit_erschoepft": true,
       "source": "mydealz"
     },
     {
@@ -383,35 +382,6 @@
       "limit_anzahl": 20000,
       "limit_zeitraum": null,
       "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "2bcfc6b75951",
-      "title": "The Breath Co. Mundspülung Icy Mint Gratis Testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 799,
-      "valid_from": "2026-11-14",
-      "valid_to": "2026-11-28",
-      "submission_deadline": "2026-11-28",
-      "url": "https://www.mydealz.de/deals/gzg-ab-0211-the-breath-co-mundspulung-icy-mint-gratis-testen-2859565",
-      "submit_url": "https://tbco-gratis-testen.de/",
-      "requirements": [
-        "bonfoto"
-      ],
-      "retailers": [
-        "Budni",
-        "Edeka",
-        "Globus",
-        "Müller",
-        "dm"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/f3YT7/2859565_1/re/150x150/qt/55/2859565_1.jpg",
-      "limit_anzahl": 923,
-      "limit_zeitraum": "tag",
-      "limit_reset": "Täglich um 08:00 Uhr",
       "limit_erschoepft": false,
       "source": "mydealz"
     },
