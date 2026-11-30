@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:59:18Z",
+  "generated_at": "2026-11-30T14:57:05Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -92,35 +92,6 @@
       "limit_reset": null,
       "limit_erschoepft": true,
       "source": "geldzurueck-deals"
-    },
-    {
-      "id": "07cb4032103d",
-      "title": "- Dove Duschgel / Duschschaum Body+mind Serum Range - gratis testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 3011,
-      "valid_from": null,
-      "valid_to": "2026-12-13",
-      "submission_deadline": "2026-12-13",
-      "url": "https://www.mydealz.de/deals/gzg-ab-3011-dove-bodymind-serum-range-gratis-testen-2879477",
-      "submit_url": "https://dove-serum-duschgel-cashback.de",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [
-        "Budni",
-        "Müller",
-        "Rossmann",
-        "dm"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/H8iJe/2879477_1/re/150x150/qt/55/2879477_1.jpg",
-      "limit_anzahl": 850,
-      "limit_zeitraum": "tag",
-      "limit_reset": "Täglich",
-      "limit_erschoepft": false,
-      "source": "mydealz"
     },
     {
       "id": "96aa0cc88b34",
@@ -255,6 +226,35 @@
       "source": "mydealz"
     },
     {
+      "id": "f214aaf8f148",
+      "title": "GzG - Dove Duschgel / Duschschaum Body+mind Serum Range - gratis testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2026-12-13",
+      "submission_deadline": "2026-12-13",
+      "url": "https://www.mydealz.de/deals/gzg-ab-3011-dove-bodymind-serum-range-gratis-testen-2879477",
+      "submit_url": "https://dove-serum-duschgel-cashback.de",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [
+        "Budni",
+        "Müller",
+        "Rossmann",
+        "dm"
+      ],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/H8iJe/2879477_1/re/150x150/qt/55/2879477_1.jpg",
+      "limit_anzahl": 850,
+      "limit_zeitraum": "tag",
+      "limit_reset": "Täglich",
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "d5e25e34125b",
       "title": "GzG - MadeGood Müsli-& Haferriegel Multipacks gratis testen",
       "brand": null,
@@ -295,7 +295,8 @@
       "url": "https://www.mydealz.de/deals/dentastix-gratis-testen-2879151",
       "submit_url": "https://promomo-pedigree.de/",
       "requirements": [
-        "bonfoto"
+        "bonfoto",
+        "iban"
       ],
       "retailers": [],
       "eans": [
@@ -307,7 +308,7 @@
       "limit_anzahl": 4500,
       "limit_zeitraum": "woche",
       "limit_reset": "Montags um 00:00 Uhr",
-      "limit_erschoepft": true,
+      "limit_erschoepft": false,
       "source": "mydealz"
     },
     {
