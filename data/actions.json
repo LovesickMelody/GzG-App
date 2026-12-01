@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:57:05Z",
+  "generated_at": "2026-12-01T22:17:26Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -21,31 +21,6 @@
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "abwickler"
-    },
-    {
-      "id": "61a382b881a9",
-      "title": "Abrahams Toast-Lachs Gratis Testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": null,
-      "submission_deadline": null,
-      "url": "https://geldzurueck.deals/abrahams-toast-lachs-gratis-testen",
-      "submit_url": "https://www.abrahams-gmbh.de/toast-lachs-testen/",
-      "requirements": [
-        "produktfoto",
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://geldzurueck.deals/images/201/abrahams-toast-lachs-gratis-testen_xs.png",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "geldzurueck-deals"
     },
     {
       "id": "b1272af7e977",
@@ -94,31 +69,6 @@
       "source": "geldzurueck-deals"
     },
     {
-      "id": "96aa0cc88b34",
-      "title": "- Frosch Spülmaschinen - Gel All In 1 - gratis testen - Nur bei DM",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 695,
-      "valid_from": null,
-      "valid_to": null,
-      "submission_deadline": null,
-      "url": "https://www.mydealz.de/deals/gzg-ab-0112-frosch-spulmaschinen-gel-all-in-1-gratis-testen-2883762",
-      "submit_url": "https://frosch-gratistesten.de",
-      "requirements": [
-        "bonfoto"
-      ],
-      "retailers": [
-        "dm"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/rbNf1/2883762_1/re/150x150/qt/55/2883762_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
       "id": "032186696754",
       "title": "- Rügenwalder: Mühlen Chunks gratis testen",
       "brand": null,
@@ -142,6 +92,35 @@
       "limit_anzahl": 1875,
       "limit_zeitraum": null,
       "limit_reset": "Montags um 09:00 Uhr",
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "dc428d247298",
+      "title": "Erasco Eintöpfe und Suppen nur in Dosen: 2 kaufen, 1 gratis (Cashback) nur bei REWE, EDEKA, famila, Globus & HIT",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2026-11-28",
+      "valid_to": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "url": "https://www.mydealz.de/deals/scondoo-erasco-suppeneintopfe-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884735",
+      "submit_url": "https://scondoo.de/?cashbackDetail=81875",
+      "requirements": [
+        "bonfoto",
+        "app",
+        "registrierung"
+      ],
+      "retailers": [
+        "Edeka",
+        "Globus",
+        "Rewe"
+      ],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/Bhp7Y/2884735_1/re/150x150/qt/55/2884735_1.jpg",
+      "limit_anzahl": 6000,
+      "limit_zeitraum": null,
+      "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
     },
@@ -226,6 +205,31 @@
       "source": "mydealz"
     },
     {
+      "id": "b04f38db3668",
+      "title": "Gillette Labs Body Rasierer (100% Erstattung bei Unzufriedenheit)",
+      "brand": "for me:",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2026-12-31",
+      "valid_to": "2027-01-30",
+      "submission_deadline": "2027-01-30",
+      "url": "https://www.mydealz.de/deals/gzg-gillette-labs-body-rasierer-100-erstattung-bei-unzufriedenheit-zusatz-tipp-20-gzg-auf-klingen-2886755",
+      "submit_url": "https://www.for-me-online.de/gillette-moneyback",
+      "requirements": [
+        "produktfoto",
+        "bonfoto",
+        "strichcode"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/oN4cs/2886755_1/re/150x150/qt/55/2886755_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "f214aaf8f148",
       "title": "GzG - Dove Duschgel / Duschschaum Body+mind Serum Range - gratis testen",
       "brand": null,
@@ -255,29 +259,26 @@
       "source": "mydealz"
     },
     {
-      "id": "d5e25e34125b",
-      "title": "GzG - MadeGood Müsli-& Haferriegel Multipacks gratis testen",
+      "id": "67306bca95e2",
+      "title": "GzG - Frosch Spülmaschinen - Gel All In 1 - gratis testen - Nur bei DM",
       "brand": null,
       "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2026-11-26",
-      "valid_to": "2026-11-30",
-      "submission_deadline": "2026-11-30",
-      "url": "https://www.mydealz.de/deals/gzg-madegood-musli-haferriegel-multipacks-gratis-testen-2882019",
-      "submit_url": "https://scondoo.de/?cashbackDetail=81803&utm_campaign=sh_sl&utm_medium=sh&utm_source=sl",
+      "max_refund_cents": 695,
+      "valid_from": "2026-12-01",
+      "valid_to": "2027-01-07",
+      "submission_deadline": "2027-01-07",
+      "url": "https://www.mydealz.de/deals/gzg-ab-0112-frosch-spulmaschinen-gel-all-in-1-gratis-testen-2883762",
+      "submit_url": "https://frosch-gratistesten.de",
       "requirements": [
         "bonfoto",
-        "app",
-        "registrierung"
+        "iban"
       ],
       "retailers": [
-        "Globus",
-        "Müller",
-        "Rewe"
+        "dm"
       ],
       "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/JubFs/2882019_1/re/150x150/qt/55/2882019_1.jpg",
-      "limit_anzahl": null,
+      "image_url": "https://static.mydealz.de/threads/raw/rbNf1/2883762_1/re/150x150/qt/55/2883762_1.jpg",
+      "limit_anzahl": 15000,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
@@ -383,6 +384,35 @@
       "limit_anzahl": 20000,
       "limit_zeitraum": null,
       "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "9f1827e52bd3",
+      "title": "Teil GzG - Parodontax & Sensodyne ProSchmelz Doppelpack: Hälfte zurück (+1 gratis testen ) - Deutschland & Österreich",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2026-12-01",
+      "valid_to": "2027-03-10",
+      "submission_deadline": "2027-03-10",
+      "url": "https://www.mydealz.de/deals/teil-gzg-parodontax-sensodyne-proschmelz-doppelpack-halfte-zuruck-1-gratis-testen-deutschland-osterreich-2887006",
+      "submit_url": "https://www.erlebe-haleon.de/deals/doppelpack/",
+      "requirements": [
+        "bonfoto",
+        "registrierung",
+        "iban"
+      ],
+      "retailers": [
+        "Müller",
+        "Rossmann",
+        "dm"
+      ],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/RuUN4/2887006_1/re/150x150/qt/55/2887006_1.jpg",
+      "limit_anzahl": 25000,
+      "limit_zeitraum": null,
+      "limit_reset": "Täglich",
       "limit_erschoepft": false,
       "source": "mydealz"
     },
