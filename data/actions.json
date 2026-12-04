@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:17:26Z",
+  "generated_at": "2026-12-04T05:00:42Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -67,6 +67,30 @@
       "limit_reset": null,
       "limit_erschoepft": true,
       "source": "geldzurueck-deals"
+    },
+    {
+      "id": "87d54dcb010a",
+      "title": "- Hochland 1+1 gratis Aktion - 1x Cheese Sauce + 1x Sandwich Scheiben kaufen = 1x Geld zurück",
+      "brand": "Hochland",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2027-01-04",
+      "valid_to": "2027-03-28",
+      "submission_deadline": "2027-03-28",
+      "url": "https://www.mydealz.de/deals/teil-gzg-ab-040127-hochland-11-gratis-aktion-1x-cheese-sauce-1x-sandwich-scheiben-kaufen-1x-geld-zuruck-2888196",
+      "submit_url": "https://www.hochland.de/aktion",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/V93NP/2888196_1/re/150x150/qt/55/2888196_1.jpg",
+      "limit_anzahl": 2000,
+      "limit_zeitraum": "woche",
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
     },
     {
       "id": "032186696754",
