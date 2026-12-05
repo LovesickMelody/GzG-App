@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:00:42Z",
+  "generated_at": "2026-12-05T12:58:52Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -57,7 +57,8 @@
       "url": "https://geldzurueck.deals/jetzt-3x-arla-skyr-drink-gratis-testen",
       "submit_url": "https://arla-skyr-promotion.de/",
       "requirements": [
-        "bonfoto"
+        "bonfoto",
+        "iban"
       ],
       "retailers": [],
       "eans": [],
@@ -65,8 +66,29 @@
       "limit_anzahl": 555,
       "limit_zeitraum": "tag",
       "limit_reset": null,
-      "limit_erschoepft": true,
+      "limit_erschoepft": false,
       "source": "geldzurueck-deals"
+    },
+    {
+      "id": "43c423ab4e9e",
+      "title": "\"Northgard\" Wikinger-Strategiespiel für 2,70€ (statt 8,99€) + 1 Stunde gratis testen",
+      "brand": "Google Play",
+      "type": "gratis_testen",
+      "max_refund_cents": 270,
+      "valid_from": null,
+      "valid_to": "2026-12-15",
+      "submission_deadline": "2026-12-15",
+      "url": "https://www.mydealz.de/deals/google-play-store-android-northgard-wikinger-strategiespiel-fur-270eur-statt-899eur-1-stunde-gratis-testen-2886840",
+      "submit_url": "https://play.google.com/store/apps/details?id=com.playdigious.northgard",
+      "requirements": [],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/wMH9b/2886840_1/re/150x150/qt/55/2886840_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
     },
     {
       "id": "87d54dcb010a",
@@ -116,6 +138,31 @@
       "limit_anzahl": 1875,
       "limit_zeitraum": null,
       "limit_reset": "Montags um 09:00 Uhr",
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "4c34b4797648",
+      "title": "Coca-Cola Zero Promotion 2027: Cashback bis 2 € pro Multipack / voller Kaufpreis für Einzeldosen & Flaschen [01.01.–14.02.2027]",
+      "brand": "Coca-Cola Deutschland",
+      "type": "gratis_testen",
+      "max_refund_cents": 200,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-02-14",
+      "submission_deadline": "2027-02-14",
+      "url": "https://www.mydealz.de/deals/coca-cola-zero-promotion-2027-cashback-bis-2-eur-pro-multipack-voller-kaufpreis-fur-einzeldosen-flaschen-0101-14022027-2888926",
+      "submit_url": "https://www.coca-cola.com/de/de/legal/zero-fanta-cashback",
+      "requirements": [
+        "bonfoto",
+        "registrierung",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/eKEST/2888926_1/re/150x150/qt/55/2888926_1.jpg",
+      "limit_anzahl": 1500,
+      "limit_zeitraum": "tag",
+      "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
     },
@@ -197,33 +244,6 @@
       "image_url": "https://static.mydealz.de/threads/raw/FgcbE/2866898_1/re/150x150/qt/55/2866898_1.jpg",
       "limit_anzahl": null,
       "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "83d80a484f00",
-      "title": "Geld-zurück-Garantie für NIVEA Q10 Gesichtspflege: Maximal 10€ Erstattung bei Kauf ab dem 09.11.",
-      "brand": "NIVEA",
-      "type": "gratis_testen",
-      "max_refund_cents": 1000,
-      "valid_from": "2026-11-09",
-      "valid_to": "2026-12-13",
-      "submission_deadline": "2026-12-13",
-      "url": "https://www.mydealz.de/deals/geld-zuruck-garantie-fur-nivea-q10-gesichtspflege-maximal-10eur-erstattung-bei-kauf-ab-dem-0911-2863243",
-      "submit_url": "https://www.nivea.de/articles/engage/niveaq10testen",
-      "requirements": [
-        "produktfoto",
-        "bonfoto",
-        "zusammen_fotografieren",
-        "registrierung",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/mIBfs/2863243_1/re/150x150/qt/55/2863243_1.jpg",
-      "limit_anzahl": 10000,
-      "limit_zeitraum": "woche",
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
@@ -337,6 +357,52 @@
       "source": "mydealz"
     },
     {
+      "id": "6930a6ecb504",
+      "title": "Jacobs Kapseln ( Lungo & Caramel ) gratis testen [ kein Kauf nötig ] Nespresso kompatibel",
+      "brand": "JACOBS Kaffee",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "url": "https://www.mydealz.de/deals/gzg-jacobs-kapseln-lungo-caramel-gratis-testen-kein-kauf-notig-2889108",
+      "submit_url": "https://jacobskaffee-gratistesten.de",
+      "requirements": [
+        "bonfoto"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/JUmO7/2889108_1/re/150x150/qt/55/2889108_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "f59254635efc",
+      "title": "Seobility Premium 60 Tage gratis testen – danach dauerhaft 15 % Rabatt",
+      "brand": "Seobility",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2026-12-06",
+      "submission_deadline": "2026-12-06",
+      "url": "https://www.mydealz.de/deals/seobility-premium-60-tage-gratis-testen-danach-dauerhaft-15-rabatt-2880227",
+      "submit_url": "https://www.seobility.net/lp/de/blackfriday26.html",
+      "requirements": [
+        "registrierung"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/GXplh/2880227_1/re/150x150/qt/55/2880227_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "e4bfa8605a9f",
       "title": "Spotify Premium Individual - 3 Monate gratis testen - [ Neukunden ]",
       "brand": "Spotify",
@@ -354,58 +420,6 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/pQHU6/2874540_1/re/150x150/qt/55/2874540_1.jpg",
       "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "5108c57cdfcf",
-      "title": "Teil GzG - Clearblue Schwangerschaftstest 3€ und Ovulation 5€ Cashback - DE und AT",
-      "brand": "for me:",
-      "type": "gratis_testen",
-      "max_refund_cents": 300,
-      "valid_from": "2026-11-01",
-      "valid_to": "2027-04-12",
-      "submission_deadline": "2027-04-12",
-      "url": "https://www.mydealz.de/deals/teil-gzg-ab-0111-clearblue-schwangerschaftstest-3eur-und-5eur-cashback-de-und-at-2861874",
-      "submit_url": "https://www.for-me-online.de/clearblue-cashback",
-      "requirements": [
-        "bonfoto",
-        "strichcode",
-        "handy_verifizierung",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/XewOt/2861874_1/re/150x150/qt/55/2861874_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "8503988f125d",
-      "title": "Teil GzG - Jacobs Kaffee: 2 Kaufen, das günstigere gratis",
-      "brand": "JACOBS Kaffee",
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2026-11-01",
-      "valid_to": "2026-12-24",
-      "submission_deadline": "2026-12-24",
-      "url": "https://www.mydealz.de/deals/teil-gzg-jacobs-kaffee-2-kaufen-das-gunstigere-gratis-2862522",
-      "submit_url": "https://www.jacobskaffee.de/aktionen/weihnachten-cashback/",
-      "requirements": [
-        "produktfoto",
-        "bonfoto",
-        "zusammen_fotografieren",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/s2lU0/2862522_1/re/150x150/qt/55/2862522_1.jpg",
-      "limit_anzahl": 20000,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
