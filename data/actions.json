@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:58:52Z",
+  "generated_at": "2026-12-07T14:44:13Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -373,29 +373,6 @@
       "retailers": [],
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/JUmO7/2889108_1/re/150x150/qt/55/2889108_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "f59254635efc",
-      "title": "Seobility Premium 60 Tage gratis testen – danach dauerhaft 15 % Rabatt",
-      "brand": "Seobility",
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": "2026-12-06",
-      "submission_deadline": "2026-12-06",
-      "url": "https://www.mydealz.de/deals/seobility-premium-60-tage-gratis-testen-danach-dauerhaft-15-rabatt-2880227",
-      "submit_url": "https://www.seobility.net/lp/de/blackfriday26.html",
-      "requirements": [
-        "registrierung"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/GXplh/2880227_1/re/150x150/qt/55/2880227_1.jpg",
       "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
