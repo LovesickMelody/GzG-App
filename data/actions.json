@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:44:13Z",
+  "generated_at": "2026-12-08T15:13:28Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -142,19 +142,18 @@
       "source": "mydealz"
     },
     {
-      "id": "4c34b4797648",
-      "title": "Coca-Cola Zero Promotion 2027: Cashback bis 2 € pro Multipack / voller Kaufpreis für Einzeldosen & Flaschen [01.01.–14.02.2027]",
-      "brand": "Coca-Cola Deutschland",
+      "id": "ed33a41489c1",
+      "title": "Coca-Cola Zero (Fanta Sprite usw) Promotion 2027: Cashback bis 2€ pro Multipack/voller Kaufpreis für Einzeldosen&Flaschen [1.1.–14.2.]",
+      "brand": null,
       "type": "gratis_testen",
       "max_refund_cents": 200,
       "valid_from": "2027-01-01",
       "valid_to": "2027-02-14",
       "submission_deadline": "2027-02-14",
       "url": "https://www.mydealz.de/deals/coca-cola-zero-promotion-2027-cashback-bis-2-eur-pro-multipack-voller-kaufpreis-fur-einzeldosen-flaschen-0101-14022027-2888926",
-      "submit_url": "https://www.coca-cola.com/de/de/legal/zero-fanta-cashback",
+      "submit_url": "https://zuckerfrei-probieren.de/",
       "requirements": [
         "bonfoto",
-        "registrierung",
         "iban"
       ],
       "retailers": [],
