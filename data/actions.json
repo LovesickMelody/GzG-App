@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:17:05Z",
+  "generated_at": "2026-12-12T19:20:22Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -115,6 +115,30 @@
       "source": "mydealz"
     },
     {
+      "id": "4f84041593dc",
+      "title": "- JUUZ Protein Limo gratis testen - Bis zu 3x Dosen pro Person",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 250,
+      "valid_from": "2026-12-14",
+      "valid_to": "2027-02-14",
+      "submission_deadline": "2027-02-14",
+      "url": "https://www.mydealz.de/deals/gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976",
+      "submit_url": "https://juuz.de/pages/cashback",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
+      "limit_anzahl": 31,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "032186696754",
       "title": "- Rügenwalder: Mühlen Chunks gratis testen",
       "brand": null,
@@ -218,30 +242,6 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/Eyt7T/2884741_1/re/150x150/qt/55/2884741_1.jpg",
       "limit_anzahl": 5000,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "72a4a97a556d",
-      "title": "Florette Salat Gratis Testen bei Unzufriedenheit (mit Aktionshinweis)",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 299,
-      "valid_from": "2026-10-19",
-      "valid_to": "2027-07-31",
-      "submission_deadline": "2027-07-31",
-      "url": "https://www.mydealz.de/deals/gzg-florette-salat-gratis-testen-bei-unzufriedenheit-mit-aktionshinweis-2866898?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-florette-salat-gratis-testen-bei-unzufriedenheit-mit-aktionshinweis-2866898",
-      "submit_url": "https://florette-frische.de/",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/FgcbE/2866898_1/re/150x150/qt/55/2866898_1.jpg",
-      "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
@@ -372,6 +372,29 @@
       "retailers": [],
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/JUmO7/2889108_1/re/150x150/qt/55/2889108_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "e73d44a9ec1a",
+      "title": "Media Markt Hamburg Hummelsbüttel Maggi Fix Airfryer Gratis Testen evtl. Bundesweit",
+      "brand": "MediaMarkt",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": null,
+      "submission_deadline": null,
+      "url": "https://www.mydealz.de/deals/lokalmedia-markt-hamburg-hummelsbuttel-maggi-fix-airfryer-gratis-testen-evtl-bundesweit-2894276?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=lokalmedia-markt-hamburg-hummelsbuttel-maggi-fix-airfryer-gratis-testen-evtl-bundesweit-2894276",
+      "submit_url": "https://www.mydealz.de/visit/threadmain/2894276",
+      "requirements": [
+        "registrierung"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/2lPwK/2894276_1/re/150x150/qt/55/2894276_1.jpg",
       "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
