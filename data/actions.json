@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:20:22Z",
+  "generated_at": "2026-12-13T18:53:33Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -175,7 +175,7 @@
       "valid_to": "2027-02-14",
       "submission_deadline": "2027-02-14",
       "url": "https://www.mydealz.de/deals/coca-cola-zero-promotion-2027-cashback-bis-2-eur-pro-multipack-voller-kaufpreis-fur-einzeldosen-flaschen-0101-14022027-2888926?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=coca-cola-zero-promotion-2027-cashback-bis-2-eur-pro-multipack-voller-kaufpreis-fur-einzeldosen-flaschen-0101-14022027-2888926",
-      "submit_url": "https://zuckerfrei-probieren.de/",
+      "submit_url": null,
       "requirements": [
         "bonfoto",
         "iban"
