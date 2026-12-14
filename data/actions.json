@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:53:33Z",
+  "generated_at": "2026-12-14T20:28:43Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -46,30 +46,6 @@
       "source": "geldzurueck-deals"
     },
     {
-      "id": "9de6deed62aa",
-      "title": "Jetzt 3x Arla® Skyr Drink Gratis Testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 597,
-      "valid_from": null,
-      "valid_to": null,
-      "submission_deadline": null,
-      "url": "https://geldzurueck.deals/jetzt-3x-arla-skyr-drink-gratis-testen",
-      "submit_url": "https://arla-skyr-promotion.de/",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://geldzurueck.deals/images/202/jetzt-3x-arla-skyr-drink-gratis-testen_xs.png",
-      "limit_anzahl": 555,
-      "limit_zeitraum": "tag",
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "geldzurueck-deals"
-    },
-    {
       "id": "43c423ab4e9e",
       "title": "\"Northgard\" Wikinger-Strategiespiel für 2,70€ (statt 8,99€) + 1 Stunde gratis testen",
       "brand": "Google Play",
@@ -86,6 +62,30 @@
       "image_url": "https://static.mydealz.de/threads/raw/wMH9b/2886840_1/re/150x150/qt/55/2886840_1.jpg",
       "limit_anzahl": null,
       "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "3d64161e4f02",
+      "title": "- Dr. Oetker High Fibre Drink gratis testen",
+      "brand": "Dr. Oetker",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-28",
+      "submission_deadline": "2027-03-28",
+      "url": "https://www.mydealz.de/deals/gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394",
+      "submit_url": "https://www.oetker.de/cashback-high-fibre",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/DFjIV/2895394_1/re/150x150/qt/55/2895394_1.jpg",
+      "limit_anzahl": 3000,
+      "limit_zeitraum": "woche",
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
@@ -110,30 +110,6 @@
       "image_url": "https://static.mydealz.de/threads/raw/V93NP/2888196_1/re/150x150/qt/55/2888196_1.jpg",
       "limit_anzahl": 2000,
       "limit_zeitraum": "woche",
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "4f84041593dc",
-      "title": "- JUUZ Protein Limo gratis testen - Bis zu 3x Dosen pro Person",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 250,
-      "valid_from": "2026-12-14",
-      "valid_to": "2027-02-14",
-      "submission_deadline": "2027-02-14",
-      "url": "https://www.mydealz.de/deals/gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976",
-      "submit_url": "https://juuz.de/pages/cashback",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
-      "limit_anzahl": 31,
-      "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
@@ -166,6 +142,30 @@
       "source": "mydealz"
     },
     {
+      "id": "9534a7d40ccd",
+      "title": "Bens Original Express-Reis oder Street Food Gratis Testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 399,
+      "valid_from": "2026-12-14",
+      "valid_to": "2027-03-07",
+      "submission_deadline": "2027-03-07",
+      "url": "https://www.mydealz.de/deals/gzg-bens-original-express-reis-oder-street-food-gratis-testen-2894957?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-bens-original-express-reis-oder-street-food-gratis-testen-2894957",
+      "submit_url": "https://bens-gratis-testen.de/",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/EB0iF/2894957_1/re/150x150/qt/55/2894957_1.jpg",
+      "limit_anzahl": 1000,
+      "limit_zeitraum": "tag",
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "ed33a41489c1",
       "title": "Coca-Cola Zero (Fanta Sprite usw) Promotion 2027: Cashback bis 2€ pro Multipack/voller Kaufpreis für Einzeldosen&Flaschen [1.1.–14.2.]",
       "brand": null,
@@ -175,7 +175,7 @@
       "valid_to": "2027-02-14",
       "submission_deadline": "2027-02-14",
       "url": "https://www.mydealz.de/deals/coca-cola-zero-promotion-2027-cashback-bis-2-eur-pro-multipack-voller-kaufpreis-fur-einzeldosen-flaschen-0101-14022027-2888926?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=coca-cola-zero-promotion-2027-cashback-bis-2-eur-pro-multipack-voller-kaufpreis-fur-einzeldosen-flaschen-0101-14022027-2888926",
-      "submit_url": null,
+      "submit_url": "https://zuckerfrei-probieren.de/",
       "requirements": [
         "bonfoto",
         "iban"
@@ -273,35 +273,6 @@
       "source": "mydealz"
     },
     {
-      "id": "f214aaf8f148",
-      "title": "GzG - Dove Duschgel / Duschschaum Body+mind Serum Range - gratis testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": "2026-12-13",
-      "submission_deadline": "2026-12-13",
-      "url": "https://www.mydealz.de/deals/gzg-ab-3011-dove-bodymind-serum-range-gratis-testen-2879477?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-3011-dove-bodymind-serum-range-gratis-testen-2879477",
-      "submit_url": "https://dove-serum-duschgel-cashback.de",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [
-        "Budni",
-        "Müller",
-        "Rossmann",
-        "dm"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/H8iJe/2879477_1/re/150x150/qt/55/2879477_1.jpg",
-      "limit_anzahl": 850,
-      "limit_zeitraum": "tag",
-      "limit_reset": "Täglich",
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
       "id": "67306bca95e2",
       "title": "GzG - Frosch Spülmaschinen - Gel All In 1 - gratis testen - Nur bei DM",
       "brand": null,
@@ -322,6 +293,30 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/rbNf1/2883762_1/re/150x150/qt/55/2883762_1.jpg",
       "limit_anzahl": 15000,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "ba2bff6515d1",
+      "title": "GzG - JUUZ Protein Limo gratis testen - Bis zu 3x Dosen pro Person",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 250,
+      "valid_from": "2026-12-14",
+      "valid_to": "2027-02-14",
+      "submission_deadline": "2027-02-14",
+      "url": "https://www.mydealz.de/deals/gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976",
+      "submit_url": "https://juuz.de/pages/cashback",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
+      "limit_anzahl": 31,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
@@ -450,56 +445,6 @@
       "limit_anzahl": 25000,
       "limit_zeitraum": null,
       "limit_reset": "Täglich",
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "1c177a134b22",
-      "title": "granini MIX-IT gratis testen (bis zu 2,69 € Cashback, 7.500 Teilnahmen) bis 13.12.2026",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 269,
-      "valid_from": null,
-      "valid_to": "2026-12-13",
-      "submission_deadline": "2026-12-13",
-      "url": "https://www.mydealz.de/deals/gzg-granini-mix-it-gratis-testen-bis-zu-269-eur-cashback-7500-teilnahmen-bis-13122026-2867467?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-granini-mix-it-gratis-testen-bis-zu-269-eur-cashback-7500-teilnahmen-bis-13122026-2867467",
-      "submit_url": "https://www.granini.de/gewinn/",
-      "requirements": [
-        "bonfoto"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/hUwAN/2867467_1/re/150x150/qt/55/2867467_1.jpg",
-      "limit_anzahl": 7500,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "d39f2a2d8d8f",
-      "title": "tetesept Kreatin + Magnesium 500 (16.000 Einlösungen / 570 täglich)",
-      "brand": "tetesept",
-      "type": "gratis_testen",
-      "max_refund_cents": 599,
-      "valid_from": null,
-      "valid_to": "2026-12-13",
-      "submission_deadline": "2026-12-13",
-      "url": "https://www.mydealz.de/deals/gzg-tetesept-kreatin-magnesium-500-16000-einlosungen-570-taglich-2872845?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-tetesept-kreatin-magnesium-500-16000-einlosungen-570-taglich-2872845",
-      "submit_url": "https://tetesept-aktion.de/kreatin-magnesium",
-      "requirements": [
-        "bonfoto"
-      ],
-      "retailers": [
-        "Müller",
-        "Rossmann",
-        "dm"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/0quL2/2872845_1/re/150x150/qt/55/2872845_1.jpg",
-      "limit_anzahl": 16000,
-      "limit_zeitraum": "tag",
-      "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
     },
