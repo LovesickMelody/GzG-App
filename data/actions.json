@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:28:43Z",
+  "generated_at": "2026-12-16T00:04:00Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -15,7 +15,7 @@
       "requirements": [],
       "retailers": [],
       "eans": [],
-      "image_url": "https://unitedletsmove.org/opengraph-image",
+      "image_url": "https://www.unitedletsmove.org/opengraph-image",
       "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
@@ -44,27 +44,6 @@
       "limit_reset": "Montags um 00:00 Uhr",
       "limit_erschoepft": true,
       "source": "geldzurueck-deals"
-    },
-    {
-      "id": "43c423ab4e9e",
-      "title": "\"Northgard\" Wikinger-Strategiespiel für 2,70€ (statt 8,99€) + 1 Stunde gratis testen",
-      "brand": "Google Play",
-      "type": "gratis_testen",
-      "max_refund_cents": 270,
-      "valid_from": null,
-      "valid_to": "2026-12-15",
-      "submission_deadline": "2026-12-15",
-      "url": "https://www.mydealz.de/deals/google-play-store-android-northgard-wikinger-strategiespiel-fur-270eur-statt-899eur-1-stunde-gratis-testen-2886840?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=google-play-store-android-northgard-wikinger-strategiespiel-fur-270eur-statt-899eur-1-stunde-gratis-testen-2886840",
-      "submit_url": "https://play.google.com/store/apps/details?id=com.playdigious.northgard",
-      "requirements": [],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/wMH9b/2886840_1/re/150x150/qt/55/2886840_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
     },
     {
       "id": "3d64161e4f02",
@@ -111,33 +90,6 @@
       "limit_anzahl": 2000,
       "limit_zeitraum": "woche",
       "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "032186696754",
-      "title": "- Rügenwalder: Mühlen Chunks gratis testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 329,
-      "valid_from": "2027-01-04",
-      "valid_to": "2027-02-28",
-      "submission_deadline": "2027-02-28",
-      "url": "https://www.mydealz.de/deals/gzg-ab-040127-rugenwalder-muhlen-chunks-gratis-testen-2870351?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-040127-rugenwalder-muhlen-chunks-gratis-testen-2870351",
-      "submit_url": "https://muehlen-chunks-geschmacksgarantie.de/",
-      "requirements": [
-        "bonfoto",
-        "app",
-        "iban"
-      ],
-      "retailers": [
-        "Müller"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/vAHnd/2870351_1/re/150x150/qt/55/2870351_1.jpg",
-      "limit_anzahl": 1875,
-      "limit_zeitraum": null,
-      "limit_reset": "Montags um 09:00 Uhr",
       "limit_erschoepft": false,
       "source": "mydealz"
     },
@@ -413,6 +365,31 @@
       "retailers": [],
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/pQHU6/2874540_1/re/150x150/qt/55/2874540_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "86bed19cf308",
+      "title": "TEIL GZG [Abrahams TOAST Lachs 4 Scheiben] 2-für-1-Aktion auf Toast Lachs mit Sticker 2für1 nach Einreichung online",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 798,
+      "valid_from": null,
+      "valid_to": null,
+      "submission_deadline": null,
+      "url": "https://www.mydealz.de/deals/teil-gzg-abrahams-toast-lachs-4-scheiben-2-fur-1-aktion-auf-ausgewahlte-artikel-zb-zum-sparen-beim-doppelpack-mitbestellen-2895855?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-abrahams-toast-lachs-4-scheiben-2-fur-1-aktion-auf-ausgewahlte-artikel-zb-zum-sparen-beim-doppelpack-mitbestellen-2895855",
+      "submit_url": "https://www.abrahams-gmbh.de/2-fuer-1/",
+      "requirements": [
+        "produktfoto",
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/GE3rj/2895855_1/re/150x150/qt/55/2895855_1.jpg",
       "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
