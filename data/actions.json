@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:08:51Z",
+  "generated_at": "2026-12-17T10:48:35Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -263,6 +263,7 @@
       "submit_url": "https://juuz.de/pages/cashback",
       "requirements": [
         "bonfoto",
+        "registrierung",
         "iban"
       ],
       "retailers": [],
@@ -406,11 +407,9 @@
       "valid_to": "2027-03-10",
       "submission_deadline": "2027-03-10",
       "url": "https://www.mydealz.de/deals/teil-gzg-parodontax-sensodyne-proschmelz-doppelpack-halfte-zuruck-1-gratis-testen-deutschland-osterreich-2887006?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-parodontax-sensodyne-proschmelz-doppelpack-halfte-zuruck-1-gratis-testen-deutschland-osterreich-2887006",
-      "submit_url": null,
+      "submit_url": "https://www.erlebe-haleon.de/deals/doppelpack/",
       "requirements": [
-        "produktfoto",
         "bonfoto",
-        "zusammen_fotografieren",
         "registrierung",
         "iban"
       ],
