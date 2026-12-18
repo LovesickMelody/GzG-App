@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:48:35Z",
+  "generated_at": "2026-12-18T10:22:04Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -263,7 +263,6 @@
       "submit_url": "https://juuz.de/pages/cashback",
       "requirements": [
         "bonfoto",
-        "registrierung",
         "iban"
       ],
       "retailers": [],
