@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:22:04Z",
+  "generated_at": "2026-12-19T09:55:19Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -194,6 +194,27 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/Eyt7T/2884741_1/re/150x150/qt/55/2884741_1.jpg",
       "limit_anzahl": 5000,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "12300af5d1e5",
+      "title": "GZG ab 01.03.2027 „Castello Gratis Testen 2027“ Käse für lau",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2027-03-01",
+      "submission_deadline": "2027-03-01",
+      "url": "https://www.mydealz.de/deals/gzg-ab-01032027-castello-gratis-testen-2027-2898117?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-01032027-castello-gratis-testen-2027-2898117",
+      "submit_url": "https://blaze.f4-promotions.de/sites/castello-promotion",
+      "requirements": [],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/vID5A/2898117_1/re/150x150/qt/55/2898117_1.jpg",
+      "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
