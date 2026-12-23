@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:01:52Z",
+  "generated_at": "2026-12-23T11:12:38Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -89,6 +89,29 @@
       "image_url": "https://static.mydealz.de/threads/raw/V93NP/2888196_1/re/150x150/qt/55/2888196_1.jpg",
       "limit_anzahl": 2000,
       "limit_zeitraum": "woche",
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "dee13c820b7d",
+      "title": "- innocent Shots - Kaufe 3, zahle 2",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 229,
+      "valid_from": "2027-01-11",
+      "valid_to": "2027-03-15",
+      "submission_deadline": "2027-03-15",
+      "url": "https://www.mydealz.de/deals/teil-gzg-ab-1101-innocent-shots-kaufe-3-zahle-2-2900190?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-ab-1101-innocent-shots-kaufe-3-zahle-2-2900190",
+      "submit_url": "https://innocent-routine.de/",
+      "requirements": [
+        "bonfoto"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/Em0KK/2900190_1/re/150x150/qt/55/2900190_1.jpg",
+      "limit_anzahl": 5000,
+      "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
@@ -219,32 +242,6 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/oN4cs/2886755_1/re/150x150/qt/55/2886755_1.jpg",
       "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "67306bca95e2",
-      "title": "GzG - Frosch Spülmaschinen - Gel All In 1 - gratis testen - Nur bei DM",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 695,
-      "valid_from": "2026-12-01",
-      "valid_to": "2027-01-07",
-      "submission_deadline": "2027-01-07",
-      "url": "https://www.mydealz.de/deals/gzg-ab-0112-frosch-spulmaschinen-gel-all-in-1-gratis-testen-2883762?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0112-frosch-spulmaschinen-gel-all-in-1-gratis-testen-2883762",
-      "submit_url": "https://frosch-gratistesten.de",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [
-        "dm"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/rbNf1/2883762_1/re/150x150/qt/55/2883762_1.jpg",
-      "limit_anzahl": 15000,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
