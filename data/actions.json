@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:12:38Z",
+  "generated_at": "2026-12-24T11:13:02Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -21,6 +21,30 @@
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "abwickler"
+    },
+    {
+      "id": "486be7c87db1",
+      "title": "- BE-KIND Protein Max Riegel - gratis testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2027-01-04",
+      "valid_to": "2027-05-31",
+      "submission_deadline": "2027-05-31",
+      "url": "https://www.mydealz.de/deals/gzg-ab-0401-be-kind-protein-max-riegel-gratis-testen-2900705?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0401-be-kind-protein-max-riegel-gratis-testen-2900705",
+      "submit_url": "https://gratistesten.bekindsnacks.com/",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/CINrM/2900705_1/re/150x150/qt/55/2900705_1.jpg",
+      "limit_anzahl": 17500,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
     },
     {
       "id": "3d64161e4f02",
@@ -165,64 +189,6 @@
       "source": "mydealz"
     },
     {
-      "id": "dc428d247298",
-      "title": "Erasco Eintöpfe und Suppen nur in Dosen: 2 kaufen, 1 gratis (Cashback) nur bei REWE, EDEKA, famila, Globus & HIT",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2026-11-28",
-      "valid_to": "2026-12-31",
-      "submission_deadline": "2026-12-31",
-      "url": "https://www.mydealz.de/deals/scondoo-erasco-suppeneintopfe-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884735?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=scondoo-erasco-suppeneintopfe-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884735",
-      "submit_url": "https://scondoo.de/?cashbackDetail=81875",
-      "requirements": [
-        "bonfoto",
-        "app",
-        "registrierung"
-      ],
-      "retailers": [
-        "Edeka",
-        "Globus",
-        "Rewe"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/Bhp7Y/2884735_1/re/150x150/qt/55/2884735_1.jpg",
-      "limit_anzahl": 6000,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "95c6d91bc5b7",
-      "title": "Erasco Suppen nur im Glas: 2 kaufen, 1 gratis (Cashback) nur bei REWE, EDEKA, famila, Globus & HIT",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2026-11-28",
-      "valid_to": "2026-12-31",
-      "submission_deadline": "2026-12-31",
-      "url": "https://www.mydealz.de/deals/scondoo-erasco-suppen-im-glas-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884741?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=scondoo-erasco-suppen-im-glas-2-kaufen-1-gratis-cashback-bei-rewe-edeka-famila-globus-hit-2884741",
-      "submit_url": "https://scondoo.de/?cashbackDetail=81874",
-      "requirements": [
-        "bonfoto",
-        "app",
-        "registrierung"
-      ],
-      "retailers": [
-        "Edeka",
-        "Globus",
-        "Rewe"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/Eyt7T/2884741_1/re/150x150/qt/55/2884741_1.jpg",
-      "limit_anzahl": 5000,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
       "id": "b04f38db3668",
       "title": "Gillette Labs Body Rasierer (100% Erstattung bei Unzufriedenheit)",
       "brand": "for me:",
@@ -248,6 +214,29 @@
       "source": "mydealz"
     },
     {
+      "id": "c768ef313d28",
+      "title": "Gratis Testen: 3 Monate mehr-tanken PLUS APP gratis testen danach 0,99 EUR/Monat - kann man kündigen vorher",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 99,
+      "valid_from": null,
+      "valid_to": "2027-01-31",
+      "submission_deadline": "2027-01-31",
+      "url": "https://www.mydealz.de/deals/gratis-testen-3-monate-mehr-tanken-plus-gratis-testen-2897035?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gratis-testen-3-monate-mehr-tanken-plus-gratis-testen-2897035",
+      "submit_url": "https://www.auto-motor-und-sport.de/news/aktion-mehrtankenapp/",
+      "requirements": [
+        "app"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/Mcvut/2897035_1/re/150x150/qt/55/2897035_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "ba2bff6515d1",
       "title": "GzG - JUUZ Protein Limo gratis testen - Bis zu 3x Dosen pro Person",
       "brand": null,
@@ -266,6 +255,29 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
       "limit_anzahl": 31,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "03b9430c7d56",
+      "title": "Is This Seat Taken? Logik-Puzzle Spiel für 5,99€ (statt 9,99€ / 40% Rabatt) + 30 Min. gratis testen",
+      "brand": "Google Play",
+      "type": "gratis_testen",
+      "max_refund_cents": 599,
+      "valid_from": null,
+      "valid_to": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "url": "https://www.mydealz.de/deals/google-play-store-android-is-this-seat-taken-logik-puzzle-spiel-fur-599eur-statt-999eur-40-rabatt-30-min-gratis-testen-2897801?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=google-play-store-android-is-this-seat-taken-logik-puzzle-spiel-fur-599eur-statt-999eur-40-rabatt-30-min-gratis-testen-2897801",
+      "submit_url": "https://play.google.com/store/apps/details?id=com.PotiPoti.IsThisSeatTaken",
+      "requirements": [],
+      "retailers": [
+        "Norma"
+      ],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/Pz3fU/2897801_1/re/150x150/qt/55/2897801_1.jpg",
+      "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
