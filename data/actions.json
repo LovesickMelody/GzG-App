@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:13:02Z",
+  "generated_at": "2026-12-29T12:03:57Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -21,6 +21,54 @@
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "abwickler"
+    },
+    {
+      "id": "19a421485e55",
+      "title": "[marktguru] Heinz Curry Gewürz Ketchup gratis testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": null,
+      "submission_deadline": null,
+      "url": "https://geldzurueck.deals/marktguru-heinz-curry-gewuerz-ketchup-gratis-testen",
+      "submit_url": "https://www.marktguru.de/mb/heinz-curry-gewuerz-cashback-7518",
+      "requirements": [
+        "bonfoto",
+        "app"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://geldzurueck.deals/images/218/marktguru-heinz-curry-gewuerz-ketchup-gratis-testen_xs.png",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "geldzurueck-deals"
+    },
+    {
+      "id": "d9342cb6c169",
+      "title": "[marktguru] Heinz Feinkostsaucen mit 220 ml wieder gratis testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": null,
+      "submission_deadline": null,
+      "url": "https://geldzurueck.deals/marktguru-heinz-feinkostsaucen-220-ml-wieder-gratis-testen",
+      "submit_url": "https://www.marktguru.de/mb/heinz-feinkostsaucen-220ml-cashback-7513",
+      "requirements": [
+        "bonfoto",
+        "app"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://geldzurueck.deals/images/217/marktguru-heinz-feinkostsaucen-220-ml-wieder-gratis-testen_xs.png",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "geldzurueck-deals"
     },
     {
       "id": "486be7c87db1",
@@ -80,7 +128,7 @@
       "valid_to": "2027-04-30",
       "submission_deadline": "2027-04-30",
       "url": "https://www.mydealz.de/deals/gzg-ab-040127-ehrmann-coffedrink-glow-gratis-testen-2899449?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-040127-ehrmann-coffedrink-glow-gratis-testen-2899449",
-      "submit_url": "https://www.ehrmann.de/aktionen/coffeedrink/",
+      "submit_url": null,
       "requirements": [
         "bonfoto"
       ],
@@ -189,54 +237,6 @@
       "source": "mydealz"
     },
     {
-      "id": "b04f38db3668",
-      "title": "Gillette Labs Body Rasierer (100% Erstattung bei Unzufriedenheit)",
-      "brand": "for me:",
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2026-12-31",
-      "valid_to": "2027-01-30",
-      "submission_deadline": "2027-01-30",
-      "url": "https://www.mydealz.de/deals/gzg-gillette-labs-body-rasierer-100-erstattung-bei-unzufriedenheit-zusatz-tipp-20-gzg-auf-klingen-2886755?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-gillette-labs-body-rasierer-100-erstattung-bei-unzufriedenheit-zusatz-tipp-20-gzg-auf-klingen-2886755",
-      "submit_url": "https://www.for-me-online.de/gillette-moneyback",
-      "requirements": [
-        "produktfoto",
-        "bonfoto",
-        "strichcode"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/oN4cs/2886755_1/re/150x150/qt/55/2886755_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "c768ef313d28",
-      "title": "Gratis Testen: 3 Monate mehr-tanken PLUS APP gratis testen danach 0,99 EUR/Monat - kann man kündigen vorher",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 99,
-      "valid_from": null,
-      "valid_to": "2027-01-31",
-      "submission_deadline": "2027-01-31",
-      "url": "https://www.mydealz.de/deals/gratis-testen-3-monate-mehr-tanken-plus-gratis-testen-2897035?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gratis-testen-3-monate-mehr-tanken-plus-gratis-testen-2897035",
-      "submit_url": "https://www.auto-motor-und-sport.de/news/aktion-mehrtankenapp/",
-      "requirements": [
-        "app"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/Mcvut/2897035_1/re/150x150/qt/55/2897035_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
       "id": "ba2bff6515d1",
       "title": "GzG - JUUZ Protein Limo gratis testen - Bis zu 3x Dosen pro Person",
       "brand": null,
@@ -255,6 +255,79 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
       "limit_anzahl": 31,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "c33cf2c0922a",
+      "title": "Heinz Curry Gewürz, 100% cashback, GzG, Über Marktguru",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2026-12-29",
+      "submission_deadline": "2026-12-29",
+      "url": "https://www.mydealz.de/deals/heinz-curry-gewurz-100-cashback-gzg-uber-marktguru-2903315?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=heinz-curry-gewurz-100-cashback-gzg-uber-marktguru-2903315",
+      "submit_url": "https://www.mydealz.de/visit/threadmain/2903315",
+      "requirements": [
+        "app",
+        "registrierung"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/Mz3Zx/2903315_1/re/150x150/qt/55/2903315_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "88e70a2b8142",
+      "title": "Heinz Feinkostsaucen, 100% cashback, GzG, über Marktguru",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2026-12-29",
+      "submission_deadline": "2026-12-29",
+      "url": "https://www.mydealz.de/deals/heinz-feinkostsaucen-100-cashback-gzg-uber-marktguru-2903314?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=heinz-feinkostsaucen-100-cashback-gzg-uber-marktguru-2903314",
+      "submit_url": "https://www.mydealz.de/visit/threadmain/2903314",
+      "requirements": [
+        "app",
+        "registrierung"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/iK6Of/2903314_1/re/150x150/qt/55/2903314_1.jpg",
+      "limit_anzahl": null,
+      "limit_zeitraum": null,
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "c8a114776a2d",
+      "title": "Heinz Remoulade 400ml Gratis testen (GzG / 100% Cashback)",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": null,
+      "valid_to": "2026-12-29",
+      "submission_deadline": "2026-12-29",
+      "url": "https://www.mydealz.de/deals/marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316",
+      "submit_url": "https://www.marktguru.de/mb/heinz-remoulade-400ml-cashback-7523",
+      "requirements": [
+        "bonfoto",
+        "strichcode",
+        "app"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/4UXNd/2903316_1/re/150x150/qt/55/2903316_1.jpg",
+      "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
