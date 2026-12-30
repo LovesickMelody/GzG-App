@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:03:57Z",
+  "generated_at": "2026-12-30T11:35:59Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -21,54 +21,6 @@
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "abwickler"
-    },
-    {
-      "id": "19a421485e55",
-      "title": "[marktguru] Heinz Curry Gewürz Ketchup gratis testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": null,
-      "submission_deadline": null,
-      "url": "https://geldzurueck.deals/marktguru-heinz-curry-gewuerz-ketchup-gratis-testen",
-      "submit_url": "https://www.marktguru.de/mb/heinz-curry-gewuerz-cashback-7518",
-      "requirements": [
-        "bonfoto",
-        "app"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://geldzurueck.deals/images/218/marktguru-heinz-curry-gewuerz-ketchup-gratis-testen_xs.png",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "geldzurueck-deals"
-    },
-    {
-      "id": "d9342cb6c169",
-      "title": "[marktguru] Heinz Feinkostsaucen mit 220 ml wieder gratis testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": null,
-      "submission_deadline": null,
-      "url": "https://geldzurueck.deals/marktguru-heinz-feinkostsaucen-220-ml-wieder-gratis-testen",
-      "submit_url": "https://www.marktguru.de/mb/heinz-feinkostsaucen-220ml-cashback-7513",
-      "requirements": [
-        "bonfoto",
-        "app"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://geldzurueck.deals/images/217/marktguru-heinz-feinkostsaucen-220-ml-wieder-gratis-testen_xs.png",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "geldzurueck-deals"
     },
     {
       "id": "486be7c87db1",
@@ -128,7 +80,7 @@
       "valid_to": "2027-04-30",
       "submission_deadline": "2027-04-30",
       "url": "https://www.mydealz.de/deals/gzg-ab-040127-ehrmann-coffedrink-glow-gratis-testen-2899449?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-040127-ehrmann-coffedrink-glow-gratis-testen-2899449",
-      "submit_url": null,
+      "submit_url": "https://www.ehrmann.de/aktionen/coffeedrink/",
       "requirements": [
         "bonfoto"
       ],
@@ -137,30 +89,6 @@
       "image_url": "https://static.mydealz.de/threads/raw/iSvAQ/2899449_1/re/150x150/qt/55/2899449_1.jpg",
       "limit_anzahl": null,
       "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "87d54dcb010a",
-      "title": "- Hochland 1+1 gratis Aktion - 1x Cheese Sauce + 1x Sandwich Scheiben kaufen = 1x Geld zurück",
-      "brand": "Hochland",
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2027-01-04",
-      "valid_to": "2027-03-28",
-      "submission_deadline": "2027-03-28",
-      "url": "https://www.mydealz.de/deals/teil-gzg-ab-040127-hochland-11-gratis-aktion-1x-cheese-sauce-1x-sandwich-scheiben-kaufen-1x-geld-zuruck-2888196?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-ab-040127-hochland-11-gratis-aktion-1x-cheese-sauce-1x-sandwich-scheiben-kaufen-1x-geld-zuruck-2888196",
-      "submit_url": "https://www.hochland.de/aktion",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/V93NP/2888196_1/re/150x150/qt/55/2888196_1.jpg",
-      "limit_anzahl": 2000,
-      "limit_zeitraum": "woche",
       "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
@@ -255,79 +183,6 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
       "limit_anzahl": 31,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "c33cf2c0922a",
-      "title": "Heinz Curry Gewürz, 100% cashback, GzG, Über Marktguru",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": "2026-12-29",
-      "submission_deadline": "2026-12-29",
-      "url": "https://www.mydealz.de/deals/heinz-curry-gewurz-100-cashback-gzg-uber-marktguru-2903315?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=heinz-curry-gewurz-100-cashback-gzg-uber-marktguru-2903315",
-      "submit_url": "https://www.mydealz.de/visit/threadmain/2903315",
-      "requirements": [
-        "app",
-        "registrierung"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/Mz3Zx/2903315_1/re/150x150/qt/55/2903315_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "88e70a2b8142",
-      "title": "Heinz Feinkostsaucen, 100% cashback, GzG, über Marktguru",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": "2026-12-29",
-      "submission_deadline": "2026-12-29",
-      "url": "https://www.mydealz.de/deals/heinz-feinkostsaucen-100-cashback-gzg-uber-marktguru-2903314?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=heinz-feinkostsaucen-100-cashback-gzg-uber-marktguru-2903314",
-      "submit_url": "https://www.mydealz.de/visit/threadmain/2903314",
-      "requirements": [
-        "app",
-        "registrierung"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/iK6Of/2903314_1/re/150x150/qt/55/2903314_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "c8a114776a2d",
-      "title": "Heinz Remoulade 400ml Gratis testen (GzG / 100% Cashback)",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": "2026-12-29",
-      "submission_deadline": "2026-12-29",
-      "url": "https://www.mydealz.de/deals/marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316",
-      "submit_url": "https://www.marktguru.de/mb/heinz-remoulade-400ml-cashback-7523",
-      "requirements": [
-        "bonfoto",
-        "strichcode",
-        "app"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/4UXNd/2903316_1/re/150x150/qt/55/2903316_1.jpg",
-      "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
@@ -454,6 +309,30 @@
       "source": "mydealz"
     },
     {
+      "id": "70725f88415c",
+      "title": "Pepsi, Lipton, 7UP Zero gratis testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 219,
+      "valid_from": null,
+      "valid_to": null,
+      "submission_deadline": null,
+      "url": "https://www.mydealz.de/deals/pepsi-lipton-7up-zero-gratis-testen-2903827?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=pepsi-lipton-7up-zero-gratis-testen-2903827",
+      "submit_url": "https://www.switch2zero.de/",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/1e5Kk/2903827_1/re/150x150/qt/55/2903827_1.jpg",
+      "limit_anzahl": 3500,
+      "limit_zeitraum": "tag",
+      "limit_reset": "Täglich um 09:00 Uhr",
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "96a6745518c2",
       "title": "Schwartau Samt Weniger Zucker, Extra Weniger Zucker oder Extra Zero Gratis Testen",
       "brand": null,
@@ -503,31 +382,48 @@
       "source": "mydealz"
     },
     {
-      "id": "9f1827e52bd3",
-      "title": "Teil GzG - Parodontax & Sensodyne ProSchmelz Doppelpack: Hälfte zurück (+1 gratis testen ) - Deutschland & Österreich",
+      "id": "c95045f7f1ea",
+      "title": "Teil GzG ab 01.01 - Reese´s 1+1 Gratis Aktion",
       "brand": null,
       "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2026-12-01",
-      "valid_to": "2027-03-10",
-      "submission_deadline": "2027-03-10",
-      "url": "https://www.mydealz.de/deals/teil-gzg-parodontax-sensodyne-proschmelz-doppelpack-halfte-zuruck-1-gratis-testen-deutschland-osterreich-2887006?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-parodontax-sensodyne-proschmelz-doppelpack-halfte-zuruck-1-gratis-testen-deutschland-osterreich-2887006",
-      "submit_url": "https://www.erlebe-haleon.de/deals/doppelpack/",
+      "max_refund_cents": 219,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-02-28",
+      "submission_deadline": "2027-02-28",
+      "url": "https://www.mydealz.de/deals/teil-gzg-ab-0101-reeses-11-gratis-aktion-2903518?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-ab-0101-reeses-11-gratis-aktion-2903518",
+      "submit_url": "https://reeses-aktion.de",
       "requirements": [
-        "bonfoto",
-        "registrierung",
-        "iban"
+        "bonfoto"
       ],
-      "retailers": [
-        "Müller",
-        "Rossmann",
-        "dm"
-      ],
+      "retailers": [],
       "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/RuUN4/2887006_1/re/150x150/qt/55/2887006_1.jpg",
-      "limit_anzahl": 25000,
-      "limit_zeitraum": null,
-      "limit_reset": "Täglich",
+      "image_url": "https://static.mydealz.de/threads/raw/3W3SM/2903518_1/re/150x150/qt/55/2903518_1.jpg",
+      "limit_anzahl": 350,
+      "limit_zeitraum": "tag",
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
+      "id": "1be5a7f8d945",
+      "title": "Whiskas „Schnurren oder Geld zurück“: 7 Tage testen und bis zu 5 € zurückerhalten (ab 01.01.2027)",
+      "brand": "Whiskas",
+      "type": "gratis_testen",
+      "max_refund_cents": 500,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-04-11",
+      "submission_deadline": "2027-04-11",
+      "url": "https://www.mydealz.de/deals/whiskas-schnurren-oder-geld-zuruck-7-tage-testen-und-bis-zu-5-eur-zuruckerhalten-ab-01012027-2903581?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=whiskas-schnurren-oder-geld-zuruck-7-tage-testen-und-bis-zu-5-eur-zuruckerhalten-ab-01012027-2903581",
+      "submit_url": null,
+      "requirements": [
+        "bonfoto"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/G0Q25/2903581_1/re/150x150/qt/55/2903581_1.jpg",
+      "limit_anzahl": 1200,
+      "limit_zeitraum": "woche",
+      "limit_reset": null,
       "limit_erschoepft": false,
       "source": "mydealz"
     },
