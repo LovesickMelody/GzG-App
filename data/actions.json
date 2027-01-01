@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:58:50Z",
+  "generated_at": "2027-01-01T12:13:29Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -23,6 +23,30 @@
       "source": "abwickler"
     },
     {
+      "id": "da61b5ff3d45",
+      "title": "Coca-Cola Zero, Fanta, Sprite & Co. gratis testen 2027",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 200,
+      "valid_from": null,
+      "valid_to": null,
+      "submission_deadline": null,
+      "url": "https://geldzurueck.deals/coca-cola-zero-fanta-sprite-zuckerfrei-gratis-testen-2027",
+      "submit_url": "https://zuckerfrei-probieren.de/",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://geldzurueck.deals/images/221/coca-cola-zero-fanta-sprite-zuckerfrei-gratis-testen-2027_xs.png",
+      "limit_anzahl": 1500,
+      "limit_zeitraum": "tag",
+      "limit_reset": null,
+      "limit_erschoepft": false,
+      "source": "geldzurueck-deals"
+    },
+    {
       "id": "37f8d0614b7c",
       "title": "Switch 2 Zero – Pepsi, 7UP, Lipton, Rockstar & Schwip Schwap Gratis Testen",
       "brand": null,
@@ -34,7 +58,9 @@
       "url": "https://geldzurueck.deals/switch-2-zero-pepsi-7up-lipton-rockstar-schwip-schwap-gratis-testen",
       "submit_url": "https://www.switch2zero.de/",
       "requirements": [
+        "produktfoto",
         "bonfoto",
+        "zusammen_fotografieren",
         "iban"
       ],
       "retailers": [],
@@ -90,7 +116,7 @@
       "image_url": "https://static.mydealz.de/threads/raw/DFjIV/2895394_1/re/150x150/qt/55/2895394_1.jpg",
       "limit_anzahl": 3000,
       "limit_zeitraum": "woche",
-      "limit_reset": null,
+      "limit_reset": "Montags um 08:00 Uhr",
       "limit_erschoepft": false,
       "source": "mydealz"
     },
@@ -183,52 +209,6 @@
       "eans": [],
       "image_url": "https://static.mydealz.de/threads/raw/rRARC/2893976_1/re/150x150/qt/55/2893976_1.jpg",
       "limit_anzahl": 31,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "03b9430c7d56",
-      "title": "Is This Seat Taken? Logik-Puzzle Spiel für 5,99€ (statt 9,99€ / 40% Rabatt) + 30 Min. gratis testen",
-      "brand": "Google Play",
-      "type": "gratis_testen",
-      "max_refund_cents": 599,
-      "valid_from": null,
-      "valid_to": "2026-12-31",
-      "submission_deadline": "2026-12-31",
-      "url": "https://www.mydealz.de/deals/google-play-store-android-is-this-seat-taken-logik-puzzle-spiel-fur-599eur-statt-999eur-40-rabatt-30-min-gratis-testen-2897801?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=google-play-store-android-is-this-seat-taken-logik-puzzle-spiel-fur-599eur-statt-999eur-40-rabatt-30-min-gratis-testen-2897801",
-      "submit_url": "https://play.google.com/store/apps/details?id=com.PotiPoti.IsThisSeatTaken",
-      "requirements": [],
-      "retailers": [
-        "Norma"
-      ],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/Pz3fU/2897801_1/re/150x150/qt/55/2897801_1.jpg",
-      "limit_anzahl": null,
-      "limit_zeitraum": null,
-      "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "6930a6ecb504",
-      "title": "Jacobs Kapseln ( Lungo & Caramel ) gratis testen [ kein Kauf nötig ] Nespresso kompatibel",
-      "brand": "JACOBS Kaffee",
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": null,
-      "valid_to": "2026-12-31",
-      "submission_deadline": "2026-12-31",
-      "url": "https://www.mydealz.de/deals/gzg-jacobs-kapseln-lungo-caramel-gratis-testen-kein-kauf-notig-2889108?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-jacobs-kapseln-lungo-caramel-gratis-testen-kein-kauf-notig-2889108",
-      "submit_url": "https://jacobskaffee-gratistesten.de",
-      "requirements": [
-        "bonfoto"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/JUmO7/2889108_1/re/150x150/qt/55/2889108_1.jpg",
-      "limit_anzahl": null,
       "limit_zeitraum": null,
       "limit_reset": null,
       "limit_erschoepft": false,
