@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:13:29Z",
+  "generated_at": "2027-01-02T11:08:02Z",
   "actions": [
     {
       "id": "1f9d0d571179",
@@ -47,32 +47,6 @@
       "source": "geldzurueck-deals"
     },
     {
-      "id": "37f8d0614b7c",
-      "title": "Switch 2 Zero – Pepsi, 7UP, Lipton, Rockstar & Schwip Schwap Gratis Testen",
-      "brand": null,
-      "type": "gratis_testen",
-      "max_refund_cents": 219,
-      "valid_from": null,
-      "valid_to": null,
-      "submission_deadline": null,
-      "url": "https://geldzurueck.deals/switch-2-zero-pepsi-7up-lipton-rockstar-schwip-schwap-gratis-testen",
-      "submit_url": "https://www.switch2zero.de/",
-      "requirements": [
-        "produktfoto",
-        "bonfoto",
-        "zusammen_fotografieren",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://geldzurueck.deals/images/220/switch-2-zero-pepsi-7up-lipton-rockstar-schwip-schwap-gratis-testen_xs.png",
-      "limit_anzahl": 3500,
-      "limit_zeitraum": "tag",
-      "limit_reset": "Täglich um 09:00 Uhr",
-      "limit_erschoepft": false,
-      "source": "geldzurueck-deals"
-    },
-    {
       "id": "486be7c87db1",
       "title": "- BE-KIND Protein Max Riegel - gratis testen",
       "brand": null,
@@ -93,30 +67,6 @@
       "limit_anzahl": 17500,
       "limit_zeitraum": null,
       "limit_reset": null,
-      "limit_erschoepft": false,
-      "source": "mydealz"
-    },
-    {
-      "id": "3d64161e4f02",
-      "title": "- Dr. Oetker High Fibre Drink gratis testen",
-      "brand": "Dr. Oetker",
-      "type": "gratis_testen",
-      "max_refund_cents": null,
-      "valid_from": "2027-01-01",
-      "valid_to": "2027-03-28",
-      "submission_deadline": "2027-03-28",
-      "url": "https://www.mydealz.de/deals/gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394",
-      "submit_url": "https://www.oetker.de/cashback-high-fibre",
-      "requirements": [
-        "bonfoto",
-        "iban"
-      ],
-      "retailers": [],
-      "eans": [],
-      "image_url": "https://static.mydealz.de/threads/raw/DFjIV/2895394_1/re/150x150/qt/55/2895394_1.jpg",
-      "limit_anzahl": 3000,
-      "limit_zeitraum": "woche",
-      "limit_reset": "Montags um 08:00 Uhr",
       "limit_erschoepft": false,
       "source": "mydealz"
     },
@@ -188,6 +138,30 @@
       "limit_zeitraum": "tag",
       "limit_reset": null,
       "limit_erschoepft": true,
+      "source": "mydealz"
+    },
+    {
+      "id": "b8f1d8a7b775",
+      "title": "GzG - Dr. Oetker High Fibre Drink gratis testen",
+      "brand": "Dr. Oetker",
+      "type": "gratis_testen",
+      "max_refund_cents": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-28",
+      "submission_deadline": "2027-03-28",
+      "url": "https://www.mydealz.de/deals/gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394",
+      "submit_url": "https://www.oetker.de/cashback-high-fibre",
+      "requirements": [
+        "bonfoto",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/DFjIV/2895394_1/re/150x150/qt/55/2895394_1.jpg",
+      "limit_anzahl": 3000,
+      "limit_zeitraum": "woche",
+      "limit_reset": "Montags um 08:00 Uhr",
+      "limit_erschoepft": false,
       "source": "mydealz"
     },
     {
@@ -289,6 +263,32 @@
       "source": "mydealz"
     },
     {
+      "id": "f9182d60eb77",
+      "title": "Pepsi, Lipton, 7UP Zero gratis testen",
+      "brand": null,
+      "type": "gratis_testen",
+      "max_refund_cents": 219,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-01-31",
+      "submission_deadline": "2027-01-31",
+      "url": "https://www.mydealz.de/deals/pepsi-lipton-7up-zero-gratis-testen-2903827?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=pepsi-lipton-7up-zero-gratis-testen-2903827",
+      "submit_url": "https://www.switch2zero.de/",
+      "requirements": [
+        "produktfoto",
+        "bonfoto",
+        "zusammen_fotografieren",
+        "iban"
+      ],
+      "retailers": [],
+      "eans": [],
+      "image_url": "https://static.mydealz.de/threads/raw/1e5Kk/2903827_1/re/150x150/qt/55/2903827_1.jpg",
+      "limit_anzahl": 3500,
+      "limit_zeitraum": "tag",
+      "limit_reset": "Täglich um 09:00 Uhr",
+      "limit_erschoepft": false,
+      "source": "mydealz"
+    },
+    {
       "id": "96a6745518c2",
       "title": "Schwartau Samt Weniger Zucker, Extra Weniger Zucker oder Extra Zero Gratis Testen",
       "brand": null,
@@ -309,7 +309,7 @@
       "limit_anzahl": 1000,
       "limit_zeitraum": "tag",
       "limit_reset": null,
-      "limit_erschoepft": false,
+      "limit_erschoepft": true,
       "source": "mydealz"
     },
     {
@@ -338,8 +338,8 @@
       "source": "mydealz"
     },
     {
-      "id": "c95045f7f1ea",
-      "title": "Teil GzG ab 01.01 - Reese´s 1+1 Gratis Aktion",
+      "id": "a3d0cb1205a0",
+      "title": "Teil GzG - Reese´s 1+1 Gratis Aktion",
       "brand": null,
       "type": "gratis_testen",
       "max_refund_cents": 219,
